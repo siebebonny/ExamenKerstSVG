@@ -7,6 +7,7 @@ function getTemperature() {
         var url = api_call + locatie;
 
         $.get(url, function(data, status){
+            
 
             var y = 140 - data.main.temp / 40 * 100;
             var hoogte = 340 - y;
