@@ -1,5 +1,5 @@
 $("#knop").click(function(){
-    getTemperature
+    getTemperature()
 })
 
 var api_call ="https://api.openweathermap.org/data/2.5/weather?appid=81cbfbd74ce4f74f86a3b9a27d2ef23b&units=metric&lang=nl&q=";
